@@ -1,8 +1,8 @@
-import { ALLOW_THROW } from "./config.ts";
+import { ALLOW_THROW, USE_ENGLISH } from "./config.ts";
 
 function canRegister(quota: number, registered: number, amount: number) {
   if (amount <= 0) {
-    if (ALLOW_THROW) throw new Error("Participant is required");
+    if (ALLOW_THROW) throw new Error(USE_ENGLISH ? "Participant is required" : "Peserta tidak boleh kosong");
     return false;
   }
 
