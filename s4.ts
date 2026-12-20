@@ -1,4 +1,4 @@
-import { USE_ENGLISH } from "./config.ts";
+import { ALLOW_BREAK_BUSINESS_RULE, USE_ENGLISH } from "./config.ts";
 
 type Order = {
   id: number;
@@ -23,7 +23,8 @@ function applyPromo(order: Order, promo: Promo, history: History): Response {
   let errMessage: string | undefined;
 
   if (!promo.active) errMessage = USE_ENGLISH ? "Promo is not active" : "Promo tidak aktif";
-  else if (promoUsed) errMessage = USE_ENGLISH ? "Promo already redeemed" : "Promo sudah digunakan";
+  // there's no rule for this validation but promo can be exploited if history wasn't checked
+  else if (promoUsed && ALLOW_BREAK_BUSINESS_RULE) errMessage = USE_ENGLISH ? "Promo already redeemed" : "Promo sudah digunakan";
 
   if (errMessage) {
     return {
