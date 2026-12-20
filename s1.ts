@@ -1,5 +1,10 @@
+import { ALLOW_THROW } from "./config.ts";
+
 function canRegister(quota: number, registered: number, amount: number) {
-  if (amount <= 0) throw new Error("Participant is required");
+  if (amount <= 0) {
+    if (ALLOW_THROW) throw new Error("Participant is required");
+    return false;
+  }
 
   const available = quota - registered;
   if (available >= amount) return true;
