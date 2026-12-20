@@ -7,7 +7,7 @@ You need node v22.18+ to run theese study cases with ts version
 **Run All Study Cases**
 
 ```bash
-./run_all.sh
+./run_all.sh # run js version
 # or ts version
 for sc in ts/s*.ts; do
   echo
