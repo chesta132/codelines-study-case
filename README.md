@@ -2,17 +2,24 @@
 
 This repo is made for codelines registration
 
-You need node v22.18+ to run theese study cases
+You need node v22.18+ to run theese study cases with ts version
+
+**Run All Study Cases**
 
 ```bash
-# Run all
-for sc in s*.ts; do
+./run_all.sh
+# or ts version
+for sc in ts/s*.ts; do
   echo
   echo "======= $sc ========"
   node $sc
 done
-# or
-./run_all.sh
+```
+
+**Transpile TS to JS**
+
+```bash
+npx -p typescript tsc
 ```
 
 Made with no AI

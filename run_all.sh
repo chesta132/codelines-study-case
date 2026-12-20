@@ -1,4 +1,4 @@
-for sc in s*.ts; do
+for sc in js/s*.js; do
   echo
   echo "======= $sc ========"
   node $sc
