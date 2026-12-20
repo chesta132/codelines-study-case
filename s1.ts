@@ -1,6 +1,14 @@
 import { ALLOW_THROW, USE_ENGLISH } from "./config.ts";
 
 function canRegister(quota: number, registered: number, amount: number) {
+  if (quota < 0 || registered < 0) {
+    if (ALLOW_THROW) {
+      throw new Error(
+        USE_ENGLISH ? "Quota and registered participant can not be negative" : "Kuota dan peserta terdaftar tidak boleh negatif",
+      );
+    }
+    return false;
+  }
   if (amount <= 0) {
     if (ALLOW_THROW) throw new Error(USE_ENGLISH ? "Participant is required" : "Peserta tidak boleh kosong");
     return false;
