@@ -17,5 +17,7 @@ const participants: Participant[] = [
   { fee: 25000, quantity: 3 },
 ];
 
-console.log(calculateTotal(participants));
-console.log(calculateTotal([]));
+if (import.meta.main) {
+  console.log(calculateTotal(participants));
+  console.log(calculateTotal([]));
+}

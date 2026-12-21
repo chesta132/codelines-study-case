@@ -19,6 +19,8 @@ export function canRegister(quota: number, registered: number, amount: number) {
   return false;
 }
 
-console.log(canRegister(50, 48, 3));
-console.log(canRegister(50, 48, 2));
-console.log(canRegister(50, 20, 0));
+if (import.meta.main) {
+  console.log(canRegister(50, 48, 3));
+  console.log(canRegister(50, 48, 2));
+  console.log(canRegister(50, 20, 0));
+}

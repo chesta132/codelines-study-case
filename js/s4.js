@@ -26,4 +26,6 @@ export function applyPromo(order, promo, history) {
 const order = { id: 101, total: 150_000 };
 const promo = { code: "MAHASISWA10", active: false, discount: 10_000 };
 const history = [];
-console.log(applyPromo(order, promo, history));
+if (import.meta.main) {
+    console.log(applyPromo(order, promo, history));
+}

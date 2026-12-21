@@ -48,4 +48,6 @@ const order: Order = { id: 101, total: 150_000 };
 const promo: Promo = { code: "MAHASISWA10", active: false, discount: 10_000 };
 const history: History = [];
 
-console.log(applyPromo(order, promo, history));
+if (import.meta.main) {
+  console.log(applyPromo(order, promo, history));
+}

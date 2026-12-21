@@ -9,6 +9,8 @@ export function calculateDiscount(total: number, isStudent: boolean) {
   return discount;
 }
 
-console.log(calculateDiscount(100000, true));
-console.log(calculateDiscount(150000, false));
-console.log(calculateDiscount(80000, true));
+if (import.meta.main) {
+  console.log(calculateDiscount(100000, true));
+  console.log(calculateDiscount(150000, false));
+  console.log(calculateDiscount(80000, true));
+}
