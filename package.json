@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "This repo is made for codelines registration",
   "scripts": {
-    "test": "node --test js/study-case.js"
+    "test": "node --test js/test.js"
   },
   "keywords": [],
   "author": "chesta",

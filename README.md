@@ -21,7 +21,7 @@ done
 ```bash
 npm test # or pnpm test
 # or
-node --test js/study-case.js
+node --test js/test.js
 ```
 
 **Transpile TS to JS**
