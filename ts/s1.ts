@@ -1,6 +1,6 @@
 import { ALLOW_THROW, USE_ENGLISH } from "./config.ts";
 
-function canRegister(quota: number, registered: number, amount: number) {
+export function canRegister(quota: number, registered: number, amount: number) {
   if (quota < 0 || registered < 0) {
     if (ALLOW_THROW) {
       throw new Error(

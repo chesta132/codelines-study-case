@@ -1,5 +1,5 @@
 import { ALLOW_THROW, USE_ENGLISH } from "./config.js";
-function canRegister(quota, registered, amount) {
+export function canRegister(quota, registered, amount) {
     if (quota < 0 || registered < 0) {
         if (ALLOW_THROW) {
             throw new Error(USE_ENGLISH ? "Quota and registered participant can not be negative" : "Kuota dan peserta terdaftar tidak boleh negatif");

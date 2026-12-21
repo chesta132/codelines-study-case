@@ -1,5 +1,4 @@
-"use strict";
-function calculateTotal(participants) {
+export function calculateTotal(participants) {
     let total = 0;
     for (const participant of participants) {
         total += participant.fee * participant.quantity;

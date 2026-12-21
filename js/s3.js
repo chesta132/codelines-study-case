@@ -1,7 +1,6 @@
-"use strict";
 const DISCOUNT_MINIMUM = 100_000;
 const DISCOUNT_GET = 10 / 100;
-function calculateDiscount(total, isStudent) {
+export function calculateDiscount(total, isStudent) {
     let discount = 0;
     if (total >= DISCOUNT_MINIMUM && isStudent) {
         discount = total * DISCOUNT_GET;

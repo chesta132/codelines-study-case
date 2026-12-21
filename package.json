@@ -1,0 +1,24 @@
+{
+  "name": "codelines-study-case",
+  "version": "1.0.0",
+  "description": "This repo is made for codelines registration",
+  "scripts": {
+    "test": "node --test js/study-case.js"
+  },
+  "keywords": [],
+  "author": "chesta",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^26.6.12"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chesta132/codelines-study-case.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/chesta132/codelines-study-case/issues"
+  },
+  "homepage": "https://github.com/chesta132/codelines-study-case#readme"
+}

@@ -3,7 +3,7 @@ type Participant = {
   quantity: number;
 };
 
-function calculateTotal(participants: Participant[]) {
+export function calculateTotal(participants: Participant[]) {
   let total = 0;
   for (const participant of participants) {
     total += participant.fee * participant.quantity;

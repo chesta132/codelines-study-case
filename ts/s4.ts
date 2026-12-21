@@ -18,7 +18,7 @@ type Response = {
   history: History;
 };
 
-function applyPromo(order: Order, promo: Promo, history: History): Response {
+export function applyPromo(order: Order, promo: Promo, history: History): Response {
   const promoUsed = history.some((h) => h.orderId === order.id && h.code === promo.code);
   let errMessage: string | undefined;
 

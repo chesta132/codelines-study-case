@@ -1,5 +1,5 @@
 import { ALLOW_BREAK_BUSINESS_RULE, USE_ENGLISH } from "./config.js";
-function applyPromo(order, promo, history) {
+export function applyPromo(order, promo, history) {
     const promoUsed = history.some((h) => h.orderId === order.id && h.code === promo.code);
     let errMessage;
     if (!promo.active)
