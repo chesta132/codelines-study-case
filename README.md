@@ -16,10 +16,24 @@ for sc in ts/s*.ts; do
 done
 ```
 
+**Run All Study Cases with Edge Case**
+
+```bash
+npm test # or pnpm test
+# or
+node --test js/study-case.js
+```
+
 **Transpile TS to JS**
 
 ```bash
 npx -p typescript tsc
+```
+
+**Dev**
+
+```bash
+pnpm i # to make sure node test not found shut
 ```
 
 Made with no AI
